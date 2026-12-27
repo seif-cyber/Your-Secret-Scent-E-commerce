@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex" />
+<meta name="theme-color" id="themeColor" content="#2b070c" />
+<title>نموذج الواجهة وكارت العطر</title>
+<link rel="icon" type="image/png" href="../img/brand/logo-transparent.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="preload" as="image" href="img/athaq-dim.webp" />
+<link rel="preload" as="image" href="img/athaq-bottle.webp" />
+<link rel="stylesheet" href="prototype.css" />
+<script src="../js/seasons.js"></script>
+</head>
+<body>
+<header class="bar" id="bar">
+  <a class="brand" href="#top" id="brand">
+    <span class="mark"><img src="img/logo-mark.png" alt="" /><img src="img/logo-mark-dark.png" alt="" /></span>
+    <span class="word"><img src="img/logo-word.png" alt="" /><img src="img/logo-word-dark.png" alt="" /></span>
+  </a>
+  <nav class="cats" id="cats"></nav>
+  <div class="bar-actions">
+    <button type="button" id="lang"></button>
+    <button type="button" id="bag">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8h13l1 12h-15z"/><path d="M9 8V6.500a3 3 0 0 1 6 0V8" stroke-linecap="round"/></svg>
+      <span id="bagCount" aria-hidden="true">0</span>
+    </button>
+  </div>
+</header>
+
+<div class="rail" id="rail" aria-hidden="true"><span id="railThumb"></span></div>
+
+<main id="top">
+  <div class="film" id="film">
+    <!-- Scene 1: the bottle comes out of the dark, then becomes its own card -->
+    <section class="stage" id="stage">
+      <div class="pin">
+        <div class="glow" id="glow"></div>
+        <div class="beam" id="beam"></div>
+        <div class="bloom" id="bloom"></div>
+        <p class="ghost" id="stageGhost" aria-hidden="true"></p>
+
+        <h1 class="title" id="title">
+          <span class="w w1" id="w1"><b></b></span>
+          <span class="w w2" id="w2"><b></b></span>
+        </h1>
+
+        <button type="button" class="bottle" id="bottle">
+          <img class="mirror" src="img/athaq-bottle.webp" alt="" />
+          <span class="dim"><img src="img/athaq-dim.webp" alt="" /></span>
+          <span class="lit" id="lit"><img src="img/athaq-bottle.webp" alt="" /></span>
+        </button>
+        <canvas id="mist" aria-hidden="true"></canvas>
+
+        <p class="tale tale-1" id="tale1"></p>
+        <p class="tale tale-2" id="tale2"></p>
+
+        <div class="intro" id="intro">
+          <p id="sub"></p>
+          <div class="cta">
+            <a class="btn solid" href="#more" id="ctaShop" data-shop></a>
+            <a class="btn line" id="ctaWa" target="_blank" rel="noopener noreferrer"></a>
+          </div>
+        </div>
+        <div class="info" id="stageInfo"></div>
+      </div>
+      <div class="shade"></div>
+    </section>
+    <!-- Scenes 2+: one perfume per screen, rendered below -->
+  </div>
+
+  <section class="more" id="more">
+    <div class="more-head"><h2 id="moreTitle" tabindex="-1"></h2><p id="moreCount"></p></div>
+    <div class="grid" id="grid"></div>
+  </section>
+</main>
+
+<footer class="end">
+  <img src="img/logo-mark.png" alt="" width="84" height="88" />
+  <img src="img/logo-word.png" alt="Your Secret Scent Parfums" width="230" height="54" />
+</footer>
+
+<div class="curtain" id="curtain" aria-hidden="true"></div>
+<p class="toast" id="toast" role="status"></p>
+
+<script src="../js/config.js"></script>
+<script src="../js/products.js"></script>
+<script src="looks.js"></script>
+<script src="prototype.js"></script>
+</body>
+</html>
