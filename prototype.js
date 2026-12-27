@@ -1,5 +1,5 @@
-/* Prototype: hero scene and perfume card.
-   Names, sizes and prices come from the store's own js/config.js and js/products.js. */
+/* Your Secret Scent: opening scene, perfume cards and catalogue.
+   Names, sizes, prices and seasons come from data/. */
 (function () {
   'use strict';
 
@@ -31,7 +31,7 @@
       more: 'اختر سرّك', add: 'أضف إلى السلة', done: 'في السلة',
       ml: 'مل', sizes: 'اختر الحجم', love: 'أضف إلى المفضلة', spray: 'رشّة من العطر',
       lang: 'EN', langLabel: 'Switch to English', bag: 'السلة', home: 'الصفحة الرئيسية',
-      note: 'النموذج يعرض الواجهة وكارت العطر فقط',
+      note: 'لإتمام الطلب، راسلنا على واتساب',
       hello: 'مرحباً يور سيكرت سنت! أرغب في المساعدة لاختيار عطر مناسب.',
     },
     en: {
@@ -43,7 +43,7 @@
       more: 'Choose your secret', add: 'Add to bag', done: 'In your bag',
       ml: 'ml', sizes: 'Choose a size', love: 'Add to favourites', spray: 'Spray the perfume',
       lang: 'عربي', langLabel: 'التبديل إلى العربية', bag: 'Bag', home: 'Home',
-      note: 'This prototype covers the hero and the perfume card only',
+      note: 'To place your order, message us on WhatsApp',
       hello: 'Hello Your Secret Scent! I would like help choosing a fragrance.',
     },
   };
